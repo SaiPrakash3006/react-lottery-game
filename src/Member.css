@@ -1,0 +1,14 @@
+.member-card {
+  padding: 10px 40px;
+  background-color: rgb(222, 222, 124);
+  border-radius: 5px;
+  box-shadow: 0 4px 5px 0;
+  height: 130px;
+  width: 200px;
+  text-align: center;
+}
+
+.member-city {
+  color: rgb(3, 53, 97);
+  font-weight: bold;
+}
